@@ -1,0 +1,40 @@
+ICT113 – C Programming Practical Assignment
+
+Title: Creating Your First Git Repository
+
+Duration: 6 Hours
+
+Instructions: You are required to create your first Git repository and
+upload it to your GitHub account.
+
+Question:
+
+Create a GitHub repository named:
+
+jan_2026_my_first_repo
+
+Inside this repository, create a README.md file containing the following
+information:
+
+1.  Your Full Name
+2.  Your Student Number
+3.  Course Code (ICT113)
+4.  Course Title (C Programming)
+5.  A short paragraph explaining why learning C programming is important
+    in software development.
+
+Requirements:
+
+-   The repository must be public.
+-   The README file must be written using Markdown format.
+-   Commit and push the file to your GitHub repository.
+-   Submit the GitHub repository link to the lecturer.
+
+Example Repository Structure
+
+jan_2026_my_first_repo │ └── README.md
+
+Submission:
+
+Submit the GitHub repository URL before the deadline provided by the
+lecturer.
